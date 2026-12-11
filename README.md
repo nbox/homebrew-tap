@@ -5,17 +5,38 @@ This repository contains Homebrew **casks** for installing macOS apps via Homebr
 
 ## Codex Multi-Account Auto-Switcher
 
-Switcher manages multiple Codex accounts and keeps long Codex tasks running through supported interruptions.
-Requires macOS 26 Tahoe.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nbox/Codex-Multi-Account-Auto-Switcher/v0.1.4/apps/desktop/build/icon.png" width="160" alt="Codex Multi-Account Auto-Switcher icon" />
+</p>
+
+See your account limits, choose which account Codex uses, and retry temporary failures. Requires macOS 26 Tahoe.
+
+### Install
+
+If you don't have Homebrew, [install it first](https://brew.sh/). The app is not notarized; see the [installation guide](https://github.com/nbox/Codex-Multi-Account-Auto-Switcher/blob/main/docs/installation.md#homebrew).
 
 ```sh
-brew tap nbox/tap
-brew trust --cask nbox/tap/codex-multi-account-auto-switcher
 brew install --cask nbox/tap/codex-multi-account-auto-switcher
 ```
 
-If your Homebrew version has no `brew trust` command, skip that line.
-Open Switcher from **Applications**. See the [installation guide](https://github.com/nbox/Codex-Multi-Account-Auto-Switcher/blob/main/docs/installation.md#homebrew) for signing information.
+Open Switcher from **Applications**.
+
+### Demo
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nbox/Codex-Multi-Account-Auto-Switcher/v0.1.4/docs/assets/screenshots/dashboard.png" width="620" alt="Switcher dashboard with demo accounts and remaining usage" />
+</p>
+
+<details>
+<summary>Automatic switching and recovery settings</summary>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nbox/Codex-Multi-Account-Auto-Switcher/v0.1.4/docs/assets/screenshots/automatic-routing.png" width="620" alt="Automatic account selection and recovery settings" />
+</p>
+
+</details>
+
+[Project and quick start](https://github.com/nbox/Codex-Multi-Account-Auto-Switcher) · [Update](https://github.com/nbox/Codex-Multi-Account-Auto-Switcher/blob/main/docs/updates.md#upgrade-with-homebrew) · [Uninstall](https://github.com/nbox/Codex-Multi-Account-Auto-Switcher/blob/main/docs/uninstall-and-recovery.md)
 
 ---
 
