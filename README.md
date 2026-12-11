@@ -3,6 +3,22 @@ This repository contains Homebrew **casks** for installing macOS apps via Homebr
 
 ---
 
+## Codex Multi-Account Auto-Switcher
+
+Switcher manages multiple Codex accounts and keeps long Codex tasks running through supported interruptions.
+Requires macOS 26 Tahoe.
+
+```sh
+brew tap nbox/tap
+brew trust --cask nbox/tap/codex-multi-account-auto-switcher
+brew install --cask nbox/tap/codex-multi-account-auto-switcher
+```
+
+If your Homebrew version has no `brew trust` command, skip that line.
+Open Switcher from **Applications**. See the [installation guide](https://github.com/nbox/Codex-Multi-Account-Auto-Switcher/blob/main/docs/installation.md#homebrew) for signing information.
+
+---
+
 ## Proxy & API Key Checker
 <p align="center">
   <img src="https://github.com/nbox/Proxy-API-Key-Checker/blob/main/assets/logo.png" width="220" alt="Proxy & API Key Checker logo " />
