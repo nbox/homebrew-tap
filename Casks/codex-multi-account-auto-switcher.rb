@@ -1,9 +1,9 @@
 cask "codex-multi-account-auto-switcher" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.13"
-  sha256 arm:   "0509737fc2e54c55f2d0f3877c64b35fd4291391fb8f6d85ce1cc7eeee3b1cc2",
-         intel: "b312c75e1117a5df848849dbe3f4bc454befff2af6c797fe6950d5bf5fdac6e1"
+  version "0.1.14"
+  sha256 arm:   "6d81f58d32d1d4a750264cffcacaed086bb8daf2b7b49e3b605a739212999540",
+         intel: "eba04e7be5e935294a6bfd443bb18d7cf4c3550a2393ea1d493053751254ed00"
 
   url "https://github.com/nbox/Codex-Multi-Account-Auto-Switcher/releases/download/v#{version}/codex-multi-account-auto-switcher-#{version}-macos-#{arch}.dmg"
 
@@ -26,7 +26,7 @@ cask "codex-multi-account-auto-switcher" do
 
   zap trash: [
     "~/Library/Application Support/Codex Switcher",
-    // Keep cleanup compatible with releases that used the legacy display name.
+    # Keep cleanup compatible with releases that used the legacy display name.
     "~/Library/Application Support/Codex Multi-Account Auto-Switcher",
     "~/Library/Preferences/com.codexswitcher.desktop.plist",
     "~/Library/Saved Application State/com.codexswitcher.desktop.savedState",
