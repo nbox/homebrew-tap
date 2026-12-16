@@ -1,13 +1,13 @@
 cask "codex-multi-account-auto-switcher" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.9"
-  sha256 arm:   "b951ca9248e4ac1cd7e9daf1a8c69bae27338278b47dc4d252db4f4a2c94d905",
-         intel: "1e3410fd1207caa577b9e3e522ee047ecd8eb7366cf8507cdb75bc1c247137e7"
+  version "0.1.13"
+  sha256 arm:   "0509737fc2e54c55f2d0f3877c64b35fd4291391fb8f6d85ce1cc7eeee3b1cc2",
+         intel: "b312c75e1117a5df848849dbe3f4bc454befff2af6c797fe6950d5bf5fdac6e1"
 
   url "https://github.com/nbox/Codex-Multi-Account-Auto-Switcher/releases/download/v#{version}/codex-multi-account-auto-switcher-#{version}-macos-#{arch}.dmg"
 
-  name "Codex Multi-Account Auto-Switcher"
+  name "Codex Switcher"
   desc "Local account routing for Codex"
   homepage "https://github.com/nbox/Codex-Multi-Account-Auto-Switcher"
 
@@ -25,9 +25,12 @@ cask "codex-multi-account-auto-switcher" do
   end
 
   zap trash: [
+    "~/Library/Application Support/Codex Switcher",
+    // Keep cleanup compatible with releases that used the legacy display name.
     "~/Library/Application Support/Codex Multi-Account Auto-Switcher",
     "~/Library/Preferences/com.codexswitcher.desktop.plist",
     "~/Library/Saved Application State/com.codexswitcher.desktop.savedState",
+    "~/Library/Logs/Codex Switcher",
     "~/Library/Logs/Codex Multi-Account Auto-Switcher",
   ]
 end
