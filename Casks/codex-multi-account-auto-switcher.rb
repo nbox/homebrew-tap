@@ -1,9 +1,9 @@
 cask "codex-multi-account-auto-switcher" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.15"
-  sha256 arm:   "319020e62222de4d50052b082670448a4ebd42d8d760271784414ec91b9014ed",
-         intel: "7785a8f82d594ec269c4323bdbaf00e7ee6d5c63a848fa04cda1a977942d1f69"
+  version "0.1.16"
+  sha256 arm:   "c3f5db844acaa744e57ab20d86f0fa5a86e022d9c77797c3a8467ced11a3bf0c",
+         intel: "574d4b446dc2e536e368222c00a72a717c0260c49dc9206f9061af7f10915899"
 
   url "https://github.com/nbox/Codex-Multi-Account-Auto-Switcher/releases/download/v#{version}/codex-multi-account-auto-switcher-#{version}-macos-#{arch}.dmg"
 
